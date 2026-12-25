@@ -1,0 +1,18 @@
+[package]
+name = "resumable-download"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Resumable, sha256-verified HTTP file downloads for async Rust"
+repository = "https://github.com/asinkLuno/resumable-download"
+keywords = ["http", "download", "resume", "sha256"]
+categories = ["web-programming::http-client", "filesystem"]
+
+[dependencies]
+reqwest = { version = "0.13", default-features = false }
+sha2 = "0.10"
+thiserror = "2"
+tokio = { version = "1", features = ["rt"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt", "macros"] }
